@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the article below."
+title: "MOSAIC-SEN12-CC: dataset and code for Change Captioning Meets SAR Imagery"
+license: MIT
+repository-code: "https://github.com/ChangeCapsInRS/MOSAIC-SEN12-CC"
+authors:
+  - family-names: Ozelbas
+    given-names: Enes
+  - family-names: Amasyali
+    given-names: M. Fatih
+  - family-names: Karaca
+    given-names: Ali Can
+preferred-citation:
+  type: article
+  title: "Change Captioning Meets SAR Imagery: A Multimodal Dataset and Bitemporal Modeling Framework"
+  authors:
+    - family-names: Ozelbas
+      given-names: Enes
+    - family-names: Amasyali
+      given-names: M. Fatih
+    - family-names: Karaca
+      given-names: Ali Can
+  journal: "IEEE Geoscience and Remote Sensing Letters"
+  volume: 23
+  start: 4008105
+  year: 2026
+  doi: "10.1109/LGRS.2026.3687910"
