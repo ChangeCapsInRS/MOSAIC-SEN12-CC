@@ -45,7 +45,7 @@ BigEarthNet and replaces direct feature differencing between the pre- and post-e
 | Part | Where | Contents |
 |---|---|---|
 | 💻 Code | this repository | training, inference, evaluation, ablations, LLM-as-a-Judge |
-| 🗂️ Dataset | Zenodo: coming soon (DOI 10.5281/zenodo.25238716) | `MOSAIC-SEN12-CC.json` and `images.zip` |
+| 🗂️ Dataset | Zenodo: [MOSAIC-SEN12-CC](https://zenodo.org/records/25238716) (DOI: 10.5281/zenodo.25238716) | `MOSAIC-SEN12-CC.json` and `images.zip` |
 | Model | Hugging Face: [enesozelbas/DiME-TGF](https://huggingface.co/enesozelbas/DiME-TGF) | DiME-TGF weights and the training state for resuming |
 
 ```text
